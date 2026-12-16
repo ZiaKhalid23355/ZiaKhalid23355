@@ -1,21 +1,36 @@
-How's it goin? I'm Zia 🤝
+# How's it goin? I'm Zia 🤝
 
-I'm a Web Developer and MSc IT Management (AI Specialization) student based in Malta.
+Full-Stack Developer (MERN) with hands-on AI/ML experience, finishing an MSc in IT Management & AI at GBS Malta.
 
-I'm currently focused on full-stack web development, software architecture, AI-assisted engineering and modern development workflows.
+I'm focused on full-stack web development, software architecture, AI-assisted engineering and modern development workflows.
 
-Current Focus
-* Full-Stack Web Development
-* React & Node.js
-* MongoDB & Express.js
-* Software Architecture
-* AI-Assisted Development
+📍 Malta · 💼 Open to full-time roles from March 2027 · 🌍 Open to relocation within the EU
 
-Currently Learning
-* Advanced Backend Development
-* System Design Fundamentals
-* AI Engineering & Orchestration
-* Modern Development Workflows
+## 🚀 Featured Projects
 
-Connect
-* I believe the best way to learn is by building, breaking, debugging and understanding how things work under the hood.
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| **Student Portal** | Full-stack app with JWT authentication and role-based access for faculty and students | MongoDB, Express, React, Node.js | [Live demo](https://zia-student-portal.vercel.app/demo/faculty) · [Code](https://github.com/ZiaKhalid23355/Student-Portal) |
+| **Skin Lesion Classification** | CNN that classifies 7 types of skin lesion, with a leak-free evaluation | Python, TensorFlow/Keras, scikit-learn | [Kaggle](https://www.kaggle.com/code/ziakhalid2335/cancer-detection) · [Code](https://github.com/ZiaKhalid23355/Skin-Lesion-Classification-HAM10000) |
+| **Online Donation Platform** | My first React project, kept exactly as I built it | React, Vite, React Router, Recharts | [Live demo](https://zia-donation-platform-v1.vercel.app) · [Code](https://github.com/ZiaKhalid23355/My-First-Frontend-Project-Online-Donation-Platform-Worked-with-DuctTape-and-Prayers) |
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite, JavaScript, HTML, CSS
+- **Backend:** Node.js, Express.js, REST APIs, JWT
+- **Database:** MongoDB, Mongoose
+- **AI/ML:** Python, TensorFlow/Keras, scikit-learn, pandas, NumPy
+- **Tools:** Git, GitHub, Vercel, Kaggle, Jupyter
+
+## 📚 Currently Learning
+
+- Advanced Backend Development
+- System Design Fundamentals
+- AI Engineering & Orchestration
+- Modern Development Workflows
+
+## 🤝 Connect
+
+[LinkedIn](https://linkedin.com/in/ziakhalid1)
+
+> I believe the best way to learn is by building, breaking, debugging and understanding how things work under the hood.
