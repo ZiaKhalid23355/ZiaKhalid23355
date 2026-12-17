@@ -10,10 +10,10 @@ I'm focused on full-stack web development, software architecture, AI-assisted en
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
+| **Online Donation Platform** | Full-stack donation app with demo checkout, donor accounts, an admin dashboard and live impact charts, tested with CI | MongoDB, Express, React, Node.js | [Live demo](https://zia-donation-platform.vercel.app) · [Code](https://github.com/ZiaKhalid23355/OnlineDonationPlatform-FullstackWebsite) |
 | **Student Portal** | Full-stack app with JWT authentication and role-based access for faculty and students | MongoDB, Express, React, Node.js | [Live demo](https://zia-student-portal.vercel.app/demo/faculty) · [Code](https://github.com/ZiaKhalid23355/StudentPortal-FullstackWebsite) |
 | **Skin Lesion Classification** | CNN that classifies 7 types of skin lesion, with a leak-free evaluation | Python, TensorFlow/Keras, scikit-learn | [Kaggle](https://www.kaggle.com/code/ziakhalid2335/cancer-detection) · [Code](https://github.com/ZiaKhalid23355/SkinLesionClassification-DeepLearning) |
 | **NYC Taxi Demand Analysis** | Demand and revenue analysis of 10.9M taxi trips, with forecasting and a Power BI dashboard | Python, pandas, Power BI | [Dashboard](https://github.com/ZiaKhalid23355/NYCTaxiDemandAnalysis-BusinessIntelligence/blob/main/dashboard/nyc_taxi_dashboard.pdf) · [Code](https://github.com/ZiaKhalid23355/NYCTaxiDemandAnalysis-BusinessIntelligence) |
-| **Online Donation Platform** | My first React project, kept exactly as I built it | React, Vite, React Router, Recharts | [Live demo](https://zia-donation-platform-v1.vercel.app) · [Code](https://github.com/ZiaKhalid23355/OnlineDonationPlatform-FirstFrontendProject) |
 
 ## 🛠️ Tech Stack
 
